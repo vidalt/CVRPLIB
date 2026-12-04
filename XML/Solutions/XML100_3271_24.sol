@@ -1,30 +1,31 @@
-Route #1: 27 68 46
-Route #2: 84 23
-Route #3: 67
-Route #4: 75
-Route #5: 80
-Route #6: 62 82 26 54 47 8 5 63
-Route #7: 19 1 58 18 43 49 41
-Route #8: 73 74 92
-Route #9: 61 30 44 97 78 2
-Route #10: 25
-Route #11: 81 13 89 36
-Route #12: 83 56
-Route #13: 69
-Route #14: 79 94
-Route #15: 17 70 91
-Route #16: 11 28
-Route #17: 16 90 33 4
-Route #18: 60 93 95 32 50 71 7
-Route #19: 59 39
-Route #20: 64 65 98 51 57 34 88 35
-Route #21: 87 96
-Route #22: 24 42 66
-Route #23: 6 48
-Route #24: 85 21
-Route #25: 100 86 40
-Route #26: 38 10 22
-Route #27: 3 14 55 52 72 15 12
-Route #28: 29 45 20 76 9 77 37
-Route #29: 53 64 31 99
+Route #1: 67
+Route #2: 41 49 43 18 58 1 19
+Route #3: 6 48
+Route #4: 81 13 89 36
+Route #5: 25
+Route #6: 12 15 72 52 55 14 3
+Route #7: 39 38 10 22
+Route #8: 35 88 34 57 51 98 65
+Route #9: 23 84
+Route #10: 59
+Route #11: 53 64 31 99
+Route #12: 2 78 97 44 30 61
+Route #13: 21 85
+Route #14: 60 93 95 32 50 71 7
+Route #15: 63 5 8 47 54 26 82 62
+Route #16: 46 68 27
+Route #17: 17 70 91
+Route #18: 92 74 73
+Route #19: 28 11
+Route #20: 29 45 20 76 9 77 37
+Route #21: 80
+Route #22: 75
+Route #23: 94 79
+Route #24: 4 33 90 16
+Route #25: 66 42 24
+Route #26: 69 87
+Route #27: 96
+Route #28: 83 56
+Route #29: 100 86 40
 Cost 45406
+Time 1800
